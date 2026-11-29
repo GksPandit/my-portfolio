@@ -1291,6 +1291,101 @@ opacity:.85;
 opacity:1;
 }
 
+
+
+/* ApplyIQ Project Image */
+.project-image {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background: #101c2c;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .4s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.04);
+}
+
+.project-image .coming-badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 1;
+}
+
+/* Project Type */
+.project-type {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Project Links */
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.project-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s ease;
+}
+
+.project-btn:hover {
+    background: var(--primary);
+    color: #06111d;
+    transform: translateY(-2px);
+}
+
+.project-btn.live-btn {
+    background: var(--primary);
+    color: #06111d;
+}
+
+.project-btn.live-btn:hover {
+    background: transparent;
+    color: var(--primary);
+}
+
+@media (max-width: 600px) {
+    .project-image {
+        height: 190px;
+    }
+
+    .project-links {
+        gap: 10px;
+    }
+
+    .project-btn {
+        flex: 1;
+    }
+}
+
+
+
 /*================ PROJECT RESPONSIVE ================*/
 
 @media (max-width:992px) {
@@ -1903,3 +1998,6 @@ transition:.3s;
 .scroll-top:hover{
 transform:translateY(-5px);
 }
+
+
+
